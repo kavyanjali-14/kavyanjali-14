@@ -1,16 +1,185 @@
-## Hi there 👋
+<!-- HERO HEADER -->
+<h1 align="center">
+  Hi there, I'm Kavyanjali Sirigineedi
+  <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="35" height="35" />
+</h1>
 
-<!--
-**kavyanjali-14/kavyanjali-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Aspiring Full Stack Developer • MERN Stack • Front-End Focused Builder
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Front-End+Focused+Builder;B.Tech+CSE+Student;Building+Responsive%2C+User-Friendly+Apps" alt="Typing SVG" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kavyanjali-14&label=Profile%20Views&color=0f9cf5&style=flat-square" alt="profile views" />
+</p>
+
+---
+
+## 🧑‍💻 About Me
+
+I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foundation in front-end technologies. I love building responsive, user-friendly web applications and I'm always looking to grow through real projects and internship experience.
+
+- 🌱 Currently strengthening my skills in the MERN stack (MongoDB, Express.js, React.js, Node.js)
+- 💻 Enjoy building full-stack applications with clean, responsive interfaces
+- 🔐 Comfortable implementing authentication and role-based access control
+- 📊 Interested in building admin dashboards and management systems
+- 🎯 Seeking an internship to contribute to impactful, real-world projects
+- ✨ Solving problems on LeetCode & HackerRank to sharpen my fundamentals
+
+---
+
+## 🛕 Featured Project — Temple Darshan Booking System
+
+<p align="center">
+  <strong>Temple Darshan Booking System (MERN Stack)</strong>
+</p>
+
+<p align="center">
+  A full-stack temple booking platform with role-based access, slot booking, and an admin dashboard for complete temple management.
+</p>
+
+### 🌟 Key Highlights
+
+- 🏛️ Full-stack temple booking website built with React.js, Node.js, Express.js, and MongoDB
+- 🔐 JWT authentication with role-based access for Admin and User
+- 🗓️ Temple, pooja, and darshan slot booking with booking history
+- 👤 User profile management
+- 🛠️ Admin dashboard to manage temples, poojas, slots, users, and bookings
+
+---
+
+## 📋 Other Featured Project — Complaint Register System
+
+<p align="center">
+  <strong>Complaint Register System</strong>
+</p>
+
+<p align="center">
+  A role-based complaint management system with tracking and resolution workflows.
+</p>
+
+### 🌟 Key Highlights
+
+- 🔐 Secure role-based access for User, Agent, and Admin
+- 📝 Complaint registration, status tracking, and resolution workflow
+- 🔌 RESTful APIs built with Node.js and Express.js, backed by MongoDB
+- 📱 Responsive interface for efficient complaint management and tracking
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <b>Frontend</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-%23E44D26.svg?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black" />
+</p>
+
+<p align="center">
+  <b>Backend</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-%23E11F21.svg?style=for-the-badge&logo=java&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Databases</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Tools</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-%23217346.svg?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+---
+
+## 📜 Certifications
+
+- 🎓 Cisco Networking Academy — Programming Essentials in C, Python Essentials, Operating Systems Basics
+- 🎓 Oracle Academy — Java Foundations, Java Programming
+- 🎓 Certiport — Information Technology Specialist (ITS): HTML and CSS
+- 🎓 Red Hat Academy — Python Programming
+
+---
+
+## 🏆 Achievements
+
+- ✅ Completed multiple certifications and training programs across programming, web development, and IT
+- 🏅 Coding competition excellence
+
+---
+
+## 🎓 Education
+
+| Degree | CGPA | Year |
+|---|---|---|
+| B.Tech in Computer Science and Engineering — Aditya College of Engineering and Technology | 7.81/10 | 2023–2027 |
+| Intermediate (MPC) — Aditya Junior College | 9.56/10 | 2021–2023 |
+| SSC — Sasi High School | 10/10 | 2021 |
+
+---
+
+## 👀 Visitor Counter
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kavyanjali-14&label=Profile%20Views&color=0f9cf5&style=flat-square" alt="profile views" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kavyanjali-sirigineedi-b1350b291/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/kavyanjali-14" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:1524.skavyanjali@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://leetcode.com/u/Kavyanjali_09/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/23MH1A05K8" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-%2300EA64.svg?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+</p>
+
+---
+
+## ⚡ Footer
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Thanks+for+stopping+by!;Let's+build+something+amazing+together.;Learn+%7C+Build+%7C+Ship+%7C+Grow." alt="Footer Typing SVG" />
+</p>
+
+<p align="center">
+  <i>"Building responsive, user-friendly web applications, one project at a time."</i>
+</p>
