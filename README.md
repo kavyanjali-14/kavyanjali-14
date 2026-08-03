@@ -5,12 +5,12 @@
 </h1>
 
 <h3 align="center">
-  Aspiring Full Stack Developer • MERN Stack • Front-End Focused Builder
+  Aspiring Full Stack & Cloud/DevOps Developer • MERN Stack • AWS • CI/CD
 </h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Front-End+Focused+Builder;B.Tech+CSE+Student;Building+Responsive%2C+User-Friendly+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Cloud+%26+DevOps+Enthusiast;B.Tech+CSE+Student;Building+Responsive%2C+User-Friendly+Apps" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,18 +22,57 @@
 
 ## 🧑‍💻 About Me
 
-I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foundation in front-end technologies. I love building responsive, user-friendly web applications and I'm always looking to grow through real projects and internship experience.
+I'm a B.Tech CSE student and an aspiring Full-Stack and Cloud/DevOps Developer with hands-on experience building MERN applications and deploying them on AWS. I love building responsive, user-friendly web applications, and I'm passionate about cloud technologies and CI/CD automation.
 
 - 🌱 Currently strengthening my skills in the MERN stack (MongoDB, Express.js, React.js, Node.js)
+- ☁️ Learning and building with AWS EC2, Docker, Jenkins, and Kubernetes
 - 💻 Enjoy building full-stack applications with clean, responsive interfaces
 - 🔐 Comfortable implementing authentication and role-based access control
-- 📊 Interested in building admin dashboards and management systems
+- 🔁 Interested in CI/CD automation and scalable software deployment
 - 🎯 Seeking an internship to contribute to impactful, real-world projects
 - ✨ Solving problems on LeetCode & HackerRank to sharpen my fundamentals
 
 ---
 
-## 🛕 Featured Project — Temple Darshan Booking System
+## 🚀 Featured Project — Recipe Sharing Platform with Cloud DevOps
+
+<p align="center">
+  <strong>Recipe Sharing Platform (HTML/CSS/JS + Node.js + Docker + AWS + Jenkins)</strong>
+</p>
+
+<p align="center">
+  A recipe sharing website with a fully automated cloud deployment pipeline — from containerized database to CI/CD-driven AWS hosting.
+</p>
+
+### 🌟 Key Highlights
+
+- 🍲 Full-stack recipe sharing website built with HTML, CSS, JavaScript, Node.js, and Express.js
+- 🐳 Containerized MySQL using Docker for database management
+- ☁️ Deployed the application on AWS EC2
+- ⚙️ Automated build and deployment using Jenkins CI/CD integrated with GitHub
+
+---
+
+## 📋 Featured Project — Complaint Register System
+
+<p align="center">
+  <strong>Complaint Register System</strong>
+</p>
+
+<p align="center">
+  A role-based complaint management system with tracking and resolution workflows.
+</p>
+
+### 🌟 Key Highlights
+
+- 🔐 Secure role-based access for User, Agent, and Admin
+- 📝 Complaint registration, status tracking, and resolution workflow
+- 🔌 RESTful APIs built with Node.js and Express.js, backed by MongoDB
+- 📱 Responsive interface for efficient complaint management and tracking
+
+---
+
+## 🛕 Other Project — Temple Darshan Booking System
 
 <p align="center">
   <strong>Temple Darshan Booking System (MERN Stack)</strong>
@@ -50,25 +89,6 @@ I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foun
 - 🗓️ Temple, pooja, and darshan slot booking with booking history
 - 👤 User profile management
 - 🛠️ Admin dashboard to manage temples, poojas, slots, users, and bookings
-
----
-
-## 📋 Other Featured Project — Complaint Register System
-
-<p align="center">
-  <strong>Complaint Register System</strong>
-</p>
-
-<p align="center">
-  A role-based complaint management system with tracking and resolution workflows.
-</p>
-
-### 🌟 Key Highlights
-
-- 🔐 Secure role-based access for User, Agent, and Admin
-- 📝 Complaint registration, status tracking, and resolution workflow
-- 🔌 RESTful APIs built with Node.js and Express.js, backed by MongoDB
-- 📱 Responsive interface for efficient complaint management and tracking
 
 ---
 
@@ -92,8 +112,20 @@ I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foun
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/C-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=black" />
   <img src="https://img.shields.io/badge/Java-%23E11F21.svg?style=for-the-badge&logo=java&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Cloud & DevOps</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS%20EC2-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
 <p align="center">
@@ -102,6 +134,7 @@ I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foun
 
 <p align="center">
   <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
 
@@ -113,6 +146,7 @@ I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foun
   <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Eclipse-%232C2255.svg?style=for-the-badge&logo=eclipseide&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft%20Excel-%23217346.svg?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
@@ -130,7 +164,7 @@ I'm a B.Tech CSE student and an aspiring Full Stack Developer with a strong foun
 ## 🏆 Achievements
 
 - ✅ Completed multiple certifications and training programs across programming, web development, and IT
-- 🏅 Coding competition excellence
+- 🏅 Participated in coding competitions and technical training programs
 
 ---
 
